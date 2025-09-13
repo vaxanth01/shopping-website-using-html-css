@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - E-Commerce</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <header>
+        <div class="logo">E-Shop</div>
+        <nav class="nav-horizontal">
+            <a href="home.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="#products">Products</a>
+            <a href="#new">New Arrivals</a>
+            <a href="#about">About</a>
+            <a href="#map">Location</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle" hidden>
+    <label for="sidebar-toggle" class="menu-btn mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+    <aside class="sidebar">
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="#products">Products</a>
+            <a href="#new">New Arrivals</a>
+            <a href="#about">About</a>
+            <a href="#map">Location</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </aside>
+        <div class="slider">
+                <img class="slide" src="./img/images.jpg" alt="Slider 1" style="display:block;">
+                <img class="slide" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80" alt="Slider 2" style="display:none;">
+                <img class="slide" src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=1200&q=80" alt="Slider 3" style="display:none;">
+        </div>
+        <script>
+            let current = 0;
+            const slides = document.querySelectorAll('.slide');
+            setInterval(() => {
+                slides[current].style.display = 'none';
+                current = (current + 1) % slides.length;
+                slides[current].style.display = 'block';
+            }, 4000);
+        </script>
+    <section class="hero">
+        <h1>Welcome to E-Shop</h1>
+        <p>Your one-stop shop for the best products online. Discover amazing deals and new arrivals every week!</p>
+        <a href="#products" class="shop-btn">Shop Now</a>
+    </section>
+    <section id="products" class="products">
+        <h2>Featured Products</h2>
+        <div class="product-list">
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Product 1">
+                <h3>Wireless Headphones</h3>
+                <p>$49.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=400&q=80" alt="Product 2">
+                <h3>Smart Watch</h3>
+                <p>$89.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Product 3">
+                <h3>Bluetooth Speaker</h3>
+                <p>$29.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Product 3">
+                <h3>Bluetooth Speaker</h3>
+                <p>$29.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Product 3">
+                <h3>Bluetooth Speaker</h3>
+                <p>$29.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Product 3">
+                <h3>Bluetooth Speaker</h3>
+                <p>$29.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Product 3">
+                <h3>Bluetooth Speaker</h3>
+                <p>$29.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Product 3">
+                <h3>Bluetooth Speaker</h3>
+                <p>$29.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Product 3">
+                <h3>Bluetooth Speaker</h3>
+                <p>$29.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Product 3">
+                <h3>Bluetooth Speaker</h3>
+                <p>$29.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Product 3">
+                <h3>Bluetooth Speaker</h3>
+                <p>$29.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Product 3">
+                <h3>Bluetooth Speaker</h3>
+                <p>$29.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Product 3">
+                <h3>Bluetooth Speaker</h3>
+                <p>$29.99</p>
+                <button disabled>Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    <section id="new" class="new-arrivals">
+        <h2>New Arrivals</h2>
+        <div class="new-list">
+            <div class="new-item">
+                <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=80" alt="New 1">
+                <h3>Fitness Tracker</h3>
+                <p>$59.99</p>
+            </div>
+            <div class="new-item">
+                <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=400&q=80" alt="New 2">
+                <h3>VR Headset</h3>
+                <p>$99.99</p>
+            </div>
+            <div class="new-item">
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=400&q=80" alt="New 3">
+                <h3>Portable Charger</h3>
+                <p>$24.99</p>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>E-Shop is dedicated to bringing you the latest and greatest in tech gadgets, fashion, and more. Our mission is to provide quality products at unbeatable prices, with fast shipping and excellent customer service.</p>
+        <p>Founded in 2020, we have served thousands of happy customers worldwide. Shop with confidence and enjoy a seamless online shopping experience!</p>
+    </section>
+    <section id="map" class="map-section">
+        <h2>Our Location</h2>
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=77.5946%2C12.9716%2C77.5946%2C12.9716&amp;layer=mapnik" allowfullscreen loading="lazy"></iframe>
+        <p>Visit our store at: 123 Main Street, Bangalore, India</p>
+    </section>
+    <footer id="contact">
+        <p>&copy; 2025 E-Shop. All rights reserved.</p>
+        <p>Contact: info@eshop.com | Phone: +91 98765 43210</p>
+        <p>Follow us: <a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">Twitter</a></p>
+    </footer>
+</body>
+</html>
